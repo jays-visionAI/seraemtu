@@ -1,0 +1,368 @@
+[
+  {
+    "id": "1",
+    "name": "한밤솥",
+    "category": "korean",
+    "subCategory": "찌개/전골",
+    "address": "서울 송파구 올림픽로 123",
+    "phone": "02-1234-5678",
+    "imageUrl": "https://picsum.photos/seed/restaurant1/800/600",
+    "rating": 4.5,
+    "menu": [
+      "김치찌개",
+      "된장찌개",
+      "삼겹살定食",
+      "제육볶음"
+    ],
+    "hours": "11:00 - 22:00",
+    "parking": true,
+    "room": true,
+    "description": "깔끔한 한식집에서 즐기는 정통 찌개와 전골. 단일 메뉴로 간단히 식사 가능"
+  },
+  {
+    "id": "2",
+    "name": "고기반장",
+    "category": "korean",
+    "subCategory": "삼겹살",
+    "address": "서울 송파구 잠실로 45",
+    "phone": "02-2345-6789",
+    "imageUrl": "https://picsum.photos/seed/restaurant2/800/600",
+    "rating": 4.8,
+    "menu": [
+      "삼겹살",
+      "목살",
+      "항정살",
+      "오뎅",
+      "모둠삼겹"
+    ],
+    "hours": "12:00 - 23:00",
+    "parking": true,
+    "room": true,
+    "description": "신선한 돼지고기와 다양한部位的 고기를 즐길 수 있는 삼겹살 전문점"
+  },
+  {
+    "id": "3",
+    "name": "옛날손짜장",
+    "category": "chinese",
+    "subCategory": "짜장면",
+    "address": "서울 송파구 법원대로 78",
+    "phone": "02-3456-7890",
+    "imageUrl": "https://picsum.photos/seed/restaurant3/800/600",
+    "rating": 4.6,
+    "menu": [
+      "짜장면",
+      "짬뽕",
+      "볶음밥",
+      "탕수육",
+      "팔보채"
+    ],
+    "hours": "10:30 - 21:30",
+    "parking": true,
+    "room": false,
+    "description": "오래된 레시피로 만든 본받을中华料理. 달콤한 춘장이 특징"
+  },
+  {
+    "id": "4",
+    "name": "마라사께",
+    "category": "chinese",
+    "subCategory": "마라",
+    "address": "서울 송파구 백제고산로 92",
+    "phone": "02-4567-8901",
+    "imageUrl": "https://picsum.photos/seed/restaurant4/800/600",
+    "rating": 4.4,
+    "menu": [
+      "마라샹궈",
+      "마라핫초",
+      "양꼬치",
+      "토마토달걀"
+    ],
+    "hours": "11:30 - 22:00",
+    "parking": false,
+    "room": true,
+    "description": "얼얼한 마라핫초와 신선한 재료의 조합. 다양한 중화 요리"
+  },
+  {
+    "id": "5",
+    "name": "스테이크하우스 델리",
+    "category": "western",
+    "subCategory": "스테이크",
+    "address": "서울 송파구 방이동 15",
+    "phone": "02-5678-9012",
+    "imageUrl": "https://picsum.photos/seed/restaurant5/800/600",
+    "rating": 4.7,
+    "menu": [
+      "리브아이 스테이크",
+      "필레 미ignon",
+      "램 찌프",
+      "시저 샐러드"
+    ],
+    "hours": "12:00 - 22:00",
+    "parking": true,
+    "room": false,
+    "description": "进口高端牛肉를 사용한 프리미엄 스테이크 하우스"
+  },
+  {
+    "id": "6",
+    "name": "파스타의 달인",
+    "category": "western",
+    "subCategory": "파스타",
+    "address": "서울 송파구 올림픽로 234",
+    "phone": "02-6789-0123",
+    "imageUrl": "https://picsum.photos/seed/restaurant6/800/600",
+    "rating": 4.5,
+    "menu": [
+      "알프레도 파스타",
+      "마늘 올리브유 파스타",
+      "볼로네제",
+      "카펠리니"
+    ],
+    "hours": "11:00 - 21:00",
+    "parking": true,
+    "room": false,
+    "description": "이탈리아식 레시피를 고수하는 파스타 전문점"
+  },
+  {
+    "id": "7",
+    "name": "김치전골김서방",
+    "category": "korean",
+    "subCategory": "전골",
+    "address": "서울 송파구 잠실새내로 67",
+    "phone": "02-7890-1234",
+    "imageUrl": "https://picsum.photos/seed/restaurant7/800/600",
+    "rating": 4.3,
+    "menu": [
+      "김치전골",
+      "해물전골",
+      "닭도리탕",
+      "감자탕"
+    ],
+    "hours": "10:00 - 22:00",
+    "parking": true,
+    "room": true,
+    "description": "김치와 돼지고기의 완벽한 조합, 속리산 불고기 전골"
+  },
+  {
+    "id": "8",
+    "name": "딤섬왕",
+    "category": "chinese",
+    "subCategory": "딤섬",
+    "address": "서울 송파구 석촌호수로 123",
+    "phone": "02-8901-2345",
+    "imageUrl": "https://picsum.photos/seed/restaurant8/800/600",
+    "rating": 4.6,
+    "menu": [
+      "왕교자",
+      "시وار마",
+      "유산슬",
+      "대만식짬뽕",
+      "딤섬 세트"
+    ],
+    "hours": "10:00 - 21:00",
+    "parking": false,
+    "room": true,
+    "description": "현장에서 빚는 딤섬과点心. 깔끔한 중국집"
+  },
+  {
+    "id": "9",
+    "name": "이탈리아피자헛",
+    "category": "western",
+    "subCategory": "피자",
+    "address": "서울 송파구 올림픽로 456",
+    "phone": "02-9012-3456",
+    "imageUrl": "https://picsum.photos/seed/restaurant9/800/600",
+    "rating": 4.4,
+    "menu": [
+      "마르게리따 피자",
+      "페퍼로니 피자",
+      "하와이안 피자",
+      "치즈볼"
+    ],
+    "hours": "11:00 - 23:00",
+    "parking": true,
+    "room": false,
+    "description": "화덕에서 구운 Napolitano style 피자"
+  },
+  {
+    "id": "10",
+    "name": "시골손두부",
+    "category": "korean",
+    "subCategory": "한정식",
+    "address": "서울 송파구 법원대로 89",
+    "phone": "02-0123-4567",
+    "imageUrl": "https://picsum.photos/seed/restaurant10/800/600",
+    "rating": 4.6,
+    "menu": [
+      "한정식 세트",
+      "두부요리",
+      "나물 반찬",
+      "모둠구이"
+    ],
+    "hours": "11:30 - 20:30",
+    "parking": true,
+    "room": true,
+    "description": "호두두부와 제철 나물로 구성한 건강식 한정식"
+  },
+  {
+    "id": "11",
+    "name": "홍콩반점0410",
+    "category": "chinese",
+    "subCategory": "짬뽕",
+    "address": "서울 송파구 잠실로 12",
+    "phone": "02-1111-2222",
+    "imageUrl": "https://picsum.photos/seed/restaurant11/800/600",
+    "rating": 4.5,
+    "menu": [
+      "쟁점짬뽕",
+      "유니짬뽕",
+      "炸짬뽕",
+      "짬짜면"
+    ],
+    "hours": "10:30 - 21:00",
+    "parking": true,
+    "room": false,
+    "description": "진한 국물과 쫄깃한 면이 일품인홍콩식 짬뽕"
+  },
+  {
+    "id": "12",
+    "name": "에그엔카우",
+    "category": "western",
+    "subCategory": "브런치",
+    "address": "서울 송파구 올림픽로 567",
+    "phone": "02-2222-3333",
+    "imageUrl": "https://picsum.photos/seed/restaurant12/800/600",
+    "rating": 4.3,
+    "menu": [
+      "에그베네딕트",
+      "아보카도 토스트",
+      "팬케이크 세트",
+      "스무디"
+    ],
+    "hours": "08:00 - 16:00",
+    "parking": false,
+    "room": false,
+    "description": "아침에 꼭 맞는 에그 브런치 카페. 다양한 커피도 함께"
+  },
+  {
+    "id": "13",
+    "name": "냉면의/goto",
+    "category": "korean",
+    "subCategory": "냉면",
+    "address": "서울 송파구 석촌호수로 45",
+    "phone": "02-3333-4444",
+    "imageUrl": "https://picsum.photos/seed/restaurant13/800/600",
+    "rating": 4.7,
+    "menu": [
+      "물냉면",
+      "비냉면",
+      "열냉면",
+      "수육",
+      "두부김치"
+    ],
+    "hours": "11:00 - 20:00",
+    "parking": true,
+    "room": false,
+    "description": "夏には最適な bite면과 깊은 육수. 소고기뼈국물"
+  },
+  {
+    "id": "14",
+    "name": "훠궈나라",
+    "category": "chinese",
+    "subCategory": "훠궈",
+    "address": "서울 송파구 백제고산로 34",
+    "phone": "02-4444-5555",
+    "imageUrl": "https://picsum.photos/seed/restaurant14/800/600",
+    "rating": 4.2,
+    "menu": [
+      "마라훠궈",
+      "순두부훠궈",
+      "모둠고기세트",
+      "야채세트"
+    ],
+    "hours": "17:00 - 23:00",
+    "parking": true,
+    "room": true,
+    "description": "다양한 broth와 신선한 재료를 담은 식탁 훠궈"
+  },
+  {
+    "id": "15",
+    "name": "버거위아더",
+    "category": "western",
+    "subCategory": "버거",
+    "address": "서울 송파구 잠실새내로 89",
+    "phone": "02-5555-6666",
+    "imageUrl": "https://picsum.photos/seed/restaurant15/800/600",
+    "rating": 4.4,
+    "menu": [
+      "치즈버거",
+      "double burger",
+      "치킨버거",
+      "감자프라이",
+      "shake"
+    ],
+    "hours": "10:00 - 22:00",
+    "parking": true,
+    "room": false,
+    "description": "직접 구운 patty와 신선한 야채의 조합.的手作り감"
+  },
+  {
+    "id": "16",
+    "name": "불고기장",
+    "category": "korean",
+    "subCategory": "갈비",
+    "address": "서울 송파구 방이동 56",
+    "phone": "02-6666-7777",
+    "imageUrl": "https://picsum.photos/seed/restaurant16/800/600",
+    "rating": 4.8,
+    "menu": [
+      "갈비살",
+      "꽃살",
+      "안심살",
+      "갈비탕",
+      "보쌈"
+    ],
+    "hours": "12:00 - 22:00",
+    "parking": true,
+    "room": true,
+    "description": "优质的한우고기 갈비. 불에 구운 aroma가 일품"
+  },
+  {
+    "id": "17",
+    "name": "양꼬치하우스",
+    "category": "chinese",
+    "subCategory": "양꼬치",
+    "address": "서울 송파구 법원대로 67",
+    "phone": "02-7777-8888",
+    "imageUrl": "https://picsum.photos/seed/restaurant17/800/600",
+    "rating": 4.3,
+    "menu": [
+      "양꼬치",
+      "꿔바로우",
+      "마라두반면",
+      "볶음밥"
+    ],
+    "hours": "17:00 - 01:00",
+    "parking": false,
+    "room": true,
+    "description": "야심한 Chinese pub. 양꼬치와 中国酒의 조합"
+  },
+  {
+    "id": "18",
+    "name": "샐러드바99",
+    "category": "western",
+    "subCategory": "샐러드",
+    "address": "서울 송파구 올림픽로 78",
+    "phone": "02-8888-9999",
+    "imageUrl": "https://picsum.photos/seed/restaurant18/800/600",
+    "rating": 4.2,
+    "menu": [
+      "자유뷔페 샐러드",
+      "protein 샐러드",
+      "과일바",
+      "요거트"
+    ],
+    "hours": "11:00 - 20:00",
+    "parking": true,
+    "room": false,
+    "description": "신선한 야채와 다양한ドレッ싱. 건강한 한 끼"
+  }
+]
